@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JEY 바이브코딩</title>
+<meta name="description" content="말로 만들고, 주소로 나눕니다 — 교사 연수용 바이브코딩 강의 자료">
+<meta name="theme-color" content="#142033">
+<!-- 카톡·SNS 미리보기(F6). 공개 주소가 정해지면 og:image를 그 주소의 전체 경로로 바꾼다. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="JEY 바이브코딩">
+<meta property="og:description" content="말로 만들고, 주소로 나눕니다 — 교사 연수">
+<meta property="og:image" content="/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23142033'/%3E%3Crect x='12' y='12' width='40' height='40' rx='6' fill='%23E3C98E'/%3E%3Ctext x='32' y='39' font-size='15' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23142033'%3EJEY%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/JEYSansKR.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="JEY 바이브코딩 처음으로"><span class="ring">JEY</span><span class="bname">바이브코딩</span></a>
+    <nav class="tnav" aria-label="주요 화면">
+      <a href="#/" data-nav="today">오늘 수업</a>
+      <a href="#/cards" data-nav="cards">카드 전체</a>
+    </nav>
+    <div class="tools">
+      <span class="pos" id="pos" aria-live="polite"></span>
+      <button id="bQr" title="QR 띄우기 (Q)">QR</button>
+      <button id="bTimer" title="타이머 (T)">타이머</button>
+      <button id="bBig" title="글씨 크게">글씨 크게</button>
+      <button id="bLec" title="강의 모드 (L)">강의 모드</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><b>JEY 바이브코딩</b> · 교사 연수 교재 · 정보 기준일 2026-12-05</div>
+    <div>단축키 <kbd>→</kbd> <kbd>←</kbd> 넘기기 <kbd>L</kbd> 강의 모드 <kbd>T</kbd> 타이머 <kbd>Q</kbd> QR <kbd>P</kbd> 인쇄</div>
+  </div>
+</footer>
+
+<button class="lecnav lp" id="lPrev" aria-label="이전">‹</button>
+<button class="lecnav ln" id="lNext" aria-label="다음">›</button>
+
+<div class="timer" id="timer" hidden>
+  <div class="tval" id="tval">00:00</div>
+  <div class="tbtns">
+    <button id="tStart">시작</button>
+    <button id="tMinus">−1분</button>
+    <button id="tPlus">+1분</button>
+    <button id="tReset">다시</button>
+    <button id="tClose" aria-label="타이머 닫기">닫기</button>
+  </div>
+</div>
+
+<div class="overlay" id="ov" hidden>
+  <div class="ovbox" id="ovbox"></div>
+  <button class="ovclose" id="ovClose">닫기 (Esc)</button>
+</div>
+
+<div id="printArea"></div>
+
+<script src="lib/qrcode.js"></script>
+<script src="data/cards.js"></script>
+<script src="data/schedule.js"></script>
+<script src="data/notes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

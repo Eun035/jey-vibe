@@ -1,0 +1,8 @@
+Pretendard — Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
+https://github.com/orioncactus/pretendard
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+
+이 폴더의 JEYSansKR.woff2는 Pretendard에서 한글 2,350자와 영문·기호만 남긴 부분 글꼴입니다.
+OFL의 예약 이름 규정에 따라 부분 추출한 글꼴의 이름을 "JEY Sans KR"로 바꿨습니다.
